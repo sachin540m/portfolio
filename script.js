@@ -23,13 +23,127 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   const navbar = document.getElementById('navbar');
+  const scrollProgress = document.getElementById('scrollProgress');
   const hamburger = document.getElementById('hamburger');
   const navLinks = document.getElementById('navLinks');
 
-  // Sticky navbar border on scroll
+  // Sticky navbar border + top scroll progress bar
   window.addEventListener('scroll', () => {
     navbar.classList.toggle('scrolled', window.scrollY > 24);
+    if (scrollProgress) {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(1, window.scrollY / docHeight) : 0;
+      scrollProgress.style.transform = `scaleX(${pct})`;
+    }
   });
+
+  // Desktop-only creative micro-interactions (cursor ring, 3D Daddy tilt, spotlight hover, magnetic CTAs)
+  const isFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (isFinePointer && !reducedMotion) {
+    const cursorRing = document.getElementById('cursorRing');
+    if (cursorRing) {
+      let cx = 0;
+      let cy = 0;
+      let tx = 0;
+      let ty = 0;
+
+      window.addEventListener('mousemove', (e) => {
+        tx = e.clientX;
+        ty = e.clientY;
+        cursorRing.classList.add('is-visible');
+      });
+
+      const tickCursor = () => {
+        cx += (tx - cx) * 0.22;
+        cy += (ty - cy) * 0.22;
+        cursorRing.style.transform = `translate3d(${cx}px, ${cy}px, 0) translate(-50%, -50%)`;
+        requestAnimationFrame(tickCursor);
+      };
+      requestAnimationFrame(tickCursor);
+
+      document.querySelectorAll('a, button, .service-card, .portfolio-card, .reel-card').forEach((el) => {
+        el.addEventListener('mouseenter', () => cursorRing.classList.add('is-hover'));
+        el.addEventListener('mouseleave', () => cursorRing.classList.remove('is-hover'));
+      });
+    }
+
+    // 3D Tilt on Daddy Portrait
+    const daddyFrame = document.querySelector('.daddy-frame');
+    if (daddyFrame) {
+      daddyFrame.addEventListener('mousemove', (e) => {
+        const rect = daddyFrame.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        daddyFrame.style.animation = 'none';
+        daddyFrame.style.transform = `perspective(900px) rotateY(${x * 9}deg) rotateX(${-y * 9}deg) scale(1.015)`;
+      });
+      daddyFrame.addEventListener('mouseleave', () => {
+        daddyFrame.style.transform = '';
+        daddyFrame.style.animation = '';
+      });
+    }
+
+    // Cursor-tracking gold spotlight on cards
+    document.querySelectorAll('.service-card, .flow-step, .web-card').forEach((card) => {
+      card.addEventListener('mousemove', (e) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+        card.style.setProperty('--my', `${e.clientY - r.top}px`);
+      });
+    });
+
+    // Magnetic hover on primary gold buttons
+    document.querySelectorAll('.btn-gold').forEach((btn) => {
+      btn.addEventListener('mousemove', (e) => {
+        const r = btn.getBoundingClientRect();
+        const dx = (e.clientX - (r.left + r.width / 2)) * 0.18;
+        const dy = (e.clientY - (r.top + r.height / 2)) * 0.18;
+        btn.style.transform = `translate3d(${dx}px, ${dy - 2}px, 0)`;
+      });
+      btn.addEventListener('mouseleave', () => {
+        btn.style.transform = '';
+      });
+    });
+  }
+
+  // Animated Metric Count-Up when scrolled into view
+  const countEls = document.querySelectorAll('.metric-val[data-count]');
+  const countObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = Number(el.dataset.count) || 0;
+        const suffix = el.dataset.suffix || '';
+        const duration = 1200;
+        const start = performance.now();
+
+        const step = (now) => {
+          const t = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - t, 3);
+          el.textContent = `${Math.round(target * eased).toLocaleString('en-IN')}${suffix}`;
+          if (t < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+        countObserver.unobserve(el);
+      });
+    },
+    { threshold: 0.4 }
+  );
+  countEls.forEach((el) => countObserver.observe(el));
+
+  // WhatsApp API 8-step sequential highlight pulse
+  const flowSteps = document.querySelectorAll('.flow-step');
+  if (flowSteps.length && !reducedMotion) {
+    let activeIdx = 0;
+    setInterval(() => {
+      flowSteps.forEach((s) => s.classList.remove('is-active-step'));
+      flowSteps[activeIdx].classList.add('is-active-step');
+      activeIdx = (activeIdx + 1) % flowSteps.length;
+    }, 1300);
+  }
 
   // Mobile menu toggle
   hamburger.addEventListener('click', () => {
