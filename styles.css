@@ -1558,6 +1558,22 @@ body.intro-active {
     grid-template-columns: 1fr;
   }
 
+  .hero-visual {
+    order: -1;
+  }
+
+  .hero {
+    padding: 28px 0 48px;
+  }
+
+  .hero-grid {
+    gap: 28px;
+  }
+
+  .daddy-frame {
+    width: min(330px, 88vw);
+  }
+
   .services-grid,
   .reels-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1629,6 +1645,18 @@ body.intro-active {
 
   .portfolio-card.is-wide {
     flex: 0 0 310px;
+  }
+
+  .hero {
+    padding: 28px 0 48px;
+  }
+
+  .hero-grid {
+    gap: 28px;
+  }
+
+  .daddy-frame {
+    width: min(330px, 88vw);
   }
 
   .services-grid,
