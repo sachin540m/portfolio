@@ -3,89 +3,42 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DigitalDaddy | Better Ideas. Bigger Brands. — 360° Digital Marketing Agency</title>
+  <title>DigitalDaddy360 — Better Ideas. Bigger Brands.</title>
   <link rel="icon" type="image/png" href="assets/logo/logo-icon.png" />
-  <meta name="description" content="DigitalDaddy (Digital Daddy 360 Media) — Performance Marketing, Meta Ads, Google Ads, WhatsApp Business API Automation, Social Media & Web Development." />
+  <meta name="description" content="DigitalDaddy360 — Hyperlocal Lead Generation, Meta & Google Ads, WhatsApp API Automation, Viral Reels & High-Converting Websites." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=23" />
+  <link rel="stylesheet" href="styles.css?v=38" />
 </head>
-<body class="intro-active hero-assembling">
-  <!-- Top Scroll Progress Bar -->
+<body>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-  <!-- Global Tap / Click Golden Spark Canvas -->
-  <canvas class="global-spark-canvas" id="globalSparkCanvas" aria-hidden="true"></canvas>
-  <!-- Custom DigitalDaddy Fedora Hat + Mustache Cursor (Desktop) -->
-  <div class="hat-cursor" id="hatCursor" aria-hidden="true">
-    <svg viewBox="0 0 64 60" width="34" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <!-- Golden Fedora Hat -->
-      <path d="M18 28L22 8C22.8 4.8 26 3 29.2 4.2L34 6L39.5 4.5C42.5 3.7 45.4 5.7 45.8 8.8L48 27" fill="#F5A623" stroke="#18202C" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M19.5 22.5C28 25 38 25 47.2 22" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
-      <path d="M6 29C18 35 46 34 58 26.5C59.5 25.6 60.5 27.5 59.2 29C48 40 17 40.5 5.2 31.5C3.8 30.5 4.6 28.2 6 29Z" fill="#F5A623" stroke="#18202C" stroke-width="2.2" stroke-linejoin="round"/>
-      <!-- Charcoal Navy Mustache (Muuch) -->
-      <path d="M32 45.5C29.5 42.5 24 41.5 19.5 45C15.8 47.8 11.5 47.5 10.5 44.5C9.8 42.5 11.8 41 13.5 41.8C12 39.8 8.2 41 8 44.8C7.7 50.5 15 53.8 21.8 51.5C26.5 49.9 30 48.2 32 46.8C34 48.2 37.5 49.9 42.2 51.5C49 53.8 56.3 50.5 56 44.8C55.8 41 52 39.8 50.5 41.8C52.2 41 54.2 42.5 53.5 44.5C52.5 47.5 48.2 47.8 44.5 45C40 41.5 34.5 42.5 32 45.5Z" fill="#252E3D"/>
-    </svg>
-  </div>
 
-  <!-- Cinematic Intro Preloader (Idea 2: kinetic-layers | Idea 3: orbit-lift | Idea 1: iris-pulse) -->
-  <div class="intro-loader" id="introLoader" data-intro="kinetic-layers" aria-hidden="true">
-    <div class="wipe-layer layer-gold"></div>
-    <div class="wipe-layer layer-navy"></div>
-    <div class="wipe-layer layer-ivory"></div>
-    <div class="intro-ambient"></div>
-    <div class="intro-stage">
-      <div class="intro-pills" aria-hidden="true">
-        <span>Meta Ads</span>
-        <span>Google Ads</span>
-        <span>WhatsApp API</span>
-        <span>360° Growth</span>
-      </div>
-      <div class="intro-hat-ring">
-        <span class="pulse-ring"></span>
-        <span class="pulse-ring ring-2"></span>
-        <svg class="orbit-svg" viewBox="0 0 140 140" aria-hidden="true">
-          <circle class="orbit-track" cx="70" cy="70" r="62" />
-          <circle class="orbit-progress" cx="70" cy="70" r="62" />
-        </svg>
-        <div class="intro-icon-wrap">
-          <img src="assets/logo/logo-icon.png" alt="DigitalDaddy Hat Icon" class="intro-icon" />
-        </div>
-      </div>
-      <p class="intro-tagline" aria-label="Better Ideas. Bigger Brands.">
-        <span>Better</span>
-        <span>Ideas.</span>
-        <span class="tag-gold">Bigger</span>
-        <span class="tag-gold">Brands.</span>
-      </p>
-      <div class="intro-bar"><span></span></div>
-    </div>
-  </div>
-
-  <!-- Sticky Floating Glassmorphism Navigation -->
+  <!-- Minimal WithHoney-Style Floating Glass Header -->
   <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a href="#hero" class="brand" aria-label="DigitalDaddy360 Home">
-        <img src="assets/logo/logo-full.jpg" alt="DigitalDaddy 360 Media" class="brand-logo" />
+    <div class="nav-inner">
+      <a href="#story" class="brand" aria-label="DigitalDaddy360 Home">
+        <img src="assets/logo/logo-icon.png" alt="DigitalDaddy Icon" class="brand-icon" />
+        <span class="brand-wordmark">
+          <strong>DIGITALDADDY</strong>
+          <small>360 MEDIA</small>
+        </span>
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
         <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
-        <a href="#hero" data-num="01" class="is-active">Home</a>
-        <a href="#services" data-num="02">Services</a>
-        <a href="#portfolio" data-num="03">Our Work</a>
-        <a href="#whatsapp-api" data-num="04">WhatsApp API</a>
+        <a href="#story" data-num="01" class="is-active">Story</a>
+        <a href="#about" data-num="02">About</a>
+        <a href="#services" data-num="03">Services</a>
+        <a href="#work" data-num="04">Work</a>
         <a href="#contact" data-num="05">Contact</a>
-        <a href="#contact" class="btn btn-gold mobile-nav-cta">
-          Let’s Talk <span class="cta-arrow" aria-hidden="true">↗</span>
-        </a>
+        <a href="#contact" class="btn btn-gold mobile-nav-cta">Hire Us ↗</a>
       </nav>
 
       <div class="nav-actions">
-        <a href="#contact" class="btn btn-gold btn-sm nav-cta-desktop">
-          Let’s Talk <span class="cta-arrow" aria-hidden="true">↗</span>
-        </a>
-        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <a href="mailto:marketing@digitaldaddy.co.in" class="nav-email">marketing@digitaldaddy.co.in</a>
+        <a href="#contact" class="btn btn-gold btn-sm nav-cta-desktop">Hire Us <span class="cta-arrow" aria-hidden="true">↗</span></a>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -93,578 +46,250 @@
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-      <div class="hero-glow"></div>
-      <canvas class="hero-particles" id="heroParticles" aria-hidden="true"></canvas>
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="eyebrow">
-            <span class="dot"></span>
-            360° Performance &amp; Creative Agency · Navi Mumbai
-          </div>
-          <h1 class="hero-title-combo">
-            <span class="mask-line"><span>Better Ideas.</span></span>
-            <span class="mask-line">
-              <span class="gold-shimmer-text" id="heroRotateWord">Smarter Growth.</span>
-            </span>
-          </h1>
-          <p class="hero-sub">
-            We don’t just run campaigns — we build brands that dominate. From scroll-stopping creatives and high-ROI Meta &amp; Google Ads to automated WhatsApp Business API funnels and conversion-first websites, <strong>DigitalDaddy360</strong> turns attention into measurable growth.
-          </p>
+    <!-- SCREEN 1 & 2: Pinned Scroll-Scrubbing Video Stage (Bessinski Frame-by-Frame) -->
+    <section class="scrub-section" id="story">
+      <div class="scrub-sticky">
+        <canvas id="scrubCanvas" aria-label="Interactive cinematic character sequence"></canvas>
+        <div class="scrub-vignette" aria-hidden="true"></div>
 
-          <div class="hero-ctas">
-            <a href="#contact" class="btn btn-gold">
-              Book a Free Consultation
-              <span aria-hidden="true">→</span>
+        <!-- 3 Minimal Editorial Story Beats -->
+        <div class="container scrub-overlay">
+          <div class="scrub-beat is-active" data-beat="0">
+            <span class="beat-kicker">DigitalDaddy360 · Navi Mumbai</span>
+            <h1>Better Ideas.<br /><span class="gold-text">Bigger Brands.</span></h1>
+            <p class="beat-sub">Scroll to see how we turn attention into revenue ↓</p>
+          </div>
+
+          <div class="scrub-beat" data-beat="1">
+            <span class="beat-kicker">What We Engineer</span>
+            <h2>Ads, Automation<br /><span class="gold-text">&amp; Viral Reels.</span></h2>
+            <p class="beat-sub">Meta Ads · Google Ads · WhatsApp API · High-Converting Sites</p>
+          </div>
+
+          <div class="scrub-beat" data-beat="2">
+            <span class="beat-kicker">Proven Impact</span>
+            <h2>50,000+ Leads.<br /><span class="gold-text">₹1 Cr+ Ad Spend.</span></h2>
+            <div class="beat-actions">
+              <a href="#work" class="btn btn-gold">Explore Real Work ↗</a>
+              <a href="#contact" class="btn btn-outline">Hire Us</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="scrub-counter" aria-hidden="true">
+          <span id="beatCounter">01 / 03</span>
+          <div class="scrub-track"><span id="scrubProgressFill"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: WithHoney-Style Word-by-Word Scroll-Lit Statement + Partners -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <span class="section-tag">ABOUT</span>
+        <p class="word-lit-statement" id="wordLitStatement">
+          DigitalDaddy360 is a performance-driven creative wing helping real estate, healthcare, and lifestyle brands generate qualified leads faster through scroll-stopping reels, hyperlocal ads, and instant WhatsApp automation.
+        </p>
+
+        <div class="partners-wrap">
+          <span class="section-tag">PARTNERS IN CRIME</span>
+          <div class="marquee-wrap" aria-hidden="true">
+            <div class="marquee-track">
+              <span>Hiranandani Panvel</span><i>✦</i>
+              <span>Satyam Navi Mumbai</span><i>✦</i>
+              <span>K Raheja</span><i>✦</i>
+              <span>Paradise Group</span><i>✦</i>
+              <span>Godrej Properties</span><i>✦</i>
+              <span>Arihant</span><i>✦</i>
+              <span>Dr. Ketaki Clinic</span><i>✦</i>
+              <span>Cerebron Physio</span><i>✦</i>
+              <span>Hiranandani Panvel</span><i>✦</i>
+              <span>Satyam Navi Mumbai</span><i>✦</i>
+              <span>K Raheja</span><i>✦</i>
+              <span>Paradise Group</span><i>✦</i>
+              <span>Godrej Properties</span><i>✦</i>
+              <span>Arihant</span><i>✦</i>
+              <span>Dr. Ketaki Clinic</span><i>✦</i>
+              <span>Cerebron Physio</span><i>✦</i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: WithHoney-Style Editorial Split + Scroll-Lit Services -->
+    <section class="services-editorial" id="services">
+      <div class="container">
+        <div class="srv-top-bar">
+          <span>[ 02 / 05 ]</span>
+          <span>SERVICES</span>
+        </div>
+
+        <div class="srv-split">
+          <div class="srv-left">
+            <h2>We strategize, create and scale brands that <span class="gold-text">dominate.</span></h2>
+            <p>
+              High-converting landing pages, scroll-stopping reels, hyperlocal Meta &amp; Google Ads, and automated WhatsApp API funnels — engineered to turn attention into qualified leads and site visits.
+            </p>
+            <a href="#contact" class="srv-box-cta">
+              <span>LET’S TALK</span>
+              <span aria-hidden="true">↗</span>
             </a>
-            <a href="#portfolio" class="btn btn-outline">Explore Our Work</a>
           </div>
 
-          <div class="hero-proof-glass">
-            <div class="proof-quote-mark" aria-hidden="true">“</div>
-            <p class="proof-text">
-              Trusted by <strong>100+ Brands</strong> across Real Estate, Healthcare &amp; Lifestyle — delivering <strong>50,000+ Leads</strong> &amp; <strong>₹1 Cr+</strong> in managed ad spend.
-            </p>
-            <div class="proof-meta">
-              <span class="proof-dot"></span>
-              <span>DigitalDaddy 360° Performance Guarantee</span>
-            </div>
+          <ul class="srv-big-list" id="srvBigList" aria-label="Our Services">
+            <li class="srv-word is-lit">Performance Ads</li>
+            <li class="srv-word">Meta &amp; Google</li>
+            <li class="srv-word">WhatsApp API</li>
+            <li class="srv-word">Viral Reels</li>
+            <li class="srv-word">Social Media</li>
+            <li class="srv-word">Websites &amp; UI/UX</li>
+            <li class="srv-word">Lead Generation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 5: Scroll-Driven 1 -> 10 Pop-Up Timelapse Reels Showcase -->
+    <section class="scroll-gallery-section" id="work">
+      <div class="scroll-gallery-sticky">
+        <div class="container sg-head">
+          <div>
+            <span class="section-tag">OUR WORK</span>
+            <h2>Reels &amp; <span class="gold-text">Shoots.</span></h2>
           </div>
+          <div class="sg-counter" id="reelCounter">01 / 10</div>
         </div>
 
-        <div class="hero-visual">
-          <div class="orbit-stage daddy-frame">
-            <div class="daddy-aura" aria-hidden="true"></div>
-            <div class="orbit-ring ring-outer" aria-hidden="true"></div>
-            <div class="orbit-ring ring-inner" aria-hidden="true"></div>
-
-            <!-- Floating 3D Service Badges -->
-            <div class="orbit-badge ob-1" data-depth="18"><span>🎯</span> Meta Ads</div>
-            <div class="orbit-badge ob-2" data-depth="24"><span>🔍</span> Google Ads</div>
-            <div class="orbit-badge ob-3" data-depth="16"><span>💬</span> WhatsApp API</div>
-            <div class="orbit-badge ob-4" data-depth="22"><span>🎬</span> Viral Reels</div>
-            <div class="orbit-badge ob-5" data-depth="14"><span>📈</span> 360° ROI</div>
-
-            <img src="assets/daddy-cutout.png" alt="DigitalDaddy — Better Ideas. Smarter Growth." class="daddy-3d-img" width="558" height="991" />
+        <div class="sg-viewport">
+          <div class="sg-track" id="reelsStageTrack">
+            <div class="reel-card is-focused">
+              <span class="reel-pill">01 · Real Estate</span>
+              <video src="assets/reels/reel-1.mp4#t=0.5" preload="metadata" playsinline muted loop></video>
+              <button class="reel-play-btn" type="button" aria-label="Play Reel 01">▶</button>
+              <div class="reel-meta"><strong>Launch Property Reel</strong></div>
+              <div class="reel-tl-bar"><span></span></div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-pill">02 · Dr. Ketaki</span>
+              <video src="assets/reels/ketaki-1.mp4#t=0.5" preload="metadata" playsinline muted loop></video>
+              <button class="reel-play-btn" type="button" aria-label="Play Reel 02">▶</button>
+              <div class="reel-meta"><strong>Aesthetics Clinic Shoot</strong></div>
+              <div class="reel-tl-bar"><span></span></div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-pill">03 · Cerebron</span>
+              <video src="assets/reels/cerebron-1.mp4#t=0.5" preload="metadata" playsinline muted loop></video>
+              <button class="reel-play-btn" type="button" aria-label="Play Reel 03">▶</button>
+              <div class="reel-meta"><strong>Physio Rehab Walkthrough</strong></div>
+              <div class="reel-tl-bar"><span></span></div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-pill">04 · Real Estate</span>
+              <video src="assets/reels/reel-2.mp4#t=0.5" preload="metadata" playsinline muted loop></video>
+              <button class="reel-play-btn" type="button" aria-label="Play Reel 04">▶</button>
+              <div class="reel-meta"><strong>High-Retention Ad Reel</strong></div>
+              <div class="reel-tl-bar"><span></span></div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-pill">05 · Dr. Ketaki</span>
+              <video src="assets/reels/ketaki-2.mp4#t=0.5" preload="metadata" playsinline muted loop></video>
+              <button class="reel-play-btn" type="button" aria-label="Play Reel 05">▶</button>
+              <div class="reel-meta"><strong>30 Days Skin Campaign</strong></div>
+              <div class="reel-tl-bar"><span></span></div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-pill">06 · Cerebron</span>
+              <video src="assets/reels/cerebron-2.mp4#t=0.5" preload="metadata" playsinline muted loop></video>
+              <button class="reel-play-btn" type="button" aria-label="Play Reel 06">▶</button>
+              <div class="reel-meta"><strong>Treatment Session Edit</strong></div>
+              <div class="reel-tl-bar"><span></span></div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-pill">07 · Real Estate</span>
+              <video src="assets/reels/reel-3.mp4#t=0.5" preload="metadata" playsinline muted loop></video>
+              <button class="reel-play-btn" type="button" aria-label="Play Reel 07">▶</button>
+              <div class="reel-meta"><strong>Luxury Residence Tour</strong></div>
+              <div class="reel-tl-bar"><span></span></div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-pill">08 · Dr. Ketaki</span>
+              <video src="assets/reels/ketaki-3.mp4#t=0.5" preload="metadata" playsinline muted loop></video>
+              <button class="reel-play-btn" type="button" aria-label="Play Reel 08">▶</button>
+              <div class="reel-meta"><strong>Doctor-Led Explainer</strong></div>
+              <div class="reel-tl-bar"><span></span></div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-pill">09 · Cerebron</span>
+              <video src="assets/reels/cerebron-3.mp4#t=0.5" preload="metadata" playsinline muted loop></video>
+              <button class="reel-play-btn" type="button" aria-label="Play Reel 09">▶</button>
+              <div class="reel-meta"><strong>Patient Recovery Story</strong></div>
+              <div class="reel-tl-bar"><span></span></div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-pill">10 · Real Estate</span>
+              <video src="assets/reels/reel-4.mp4#t=0.5" preload="metadata" playsinline muted loop></video>
+              <button class="reel-play-btn" type="button" aria-label="Play Reel 10">▶</button>
+              <div class="reel-meta"><strong>Project Launch Film</strong></div>
+              <div class="reel-tl-bar"><span></span></div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Trust Metrics Strip -->
-    <section class="metrics-strip">
-      <div class="container metrics-grid">
-        <div class="metric-item reveal">
-          <div class="metric-val" data-count="50000" data-suffix="+">50,000+</div>
-          <div class="metric-lbl">Leads Generated</div>
-        </div>
-        <div class="metric-item reveal">
-          <div class="metric-val" data-count="1" data-prefix="₹" data-suffix=" Cr+">₹1 Cr+</div>
-          <div class="metric-lbl">Ad Budget Managed</div>
-        </div>
-        <div class="metric-item reveal">
-          <div class="metric-val" data-count="1000" data-suffix="+">1,000+</div>
-          <div class="metric-lbl">Creatives Tested</div>
-        </div>
-        <div class="metric-item reveal">
-          <div class="metric-val" data-count="100" data-suffix="+">100+</div>
-          <div class="metric-lbl">Projects Delivered</div>
-        </div>
-        <div class="metric-item metric-highlight reveal">
-          <div class="metric-val" data-count="98" data-suffix="%">98%</div>
-          <div class="metric-lbl">WhatsApp Open Rate</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Dual-Row Opposite Agency & Client Marquee -->
-    <div class="marquee-wrap" aria-hidden="true">
-      <div class="marquee-track">
-        <span>Meta Ads</span><i>✦</i>
-        <span>Google Ads</span><i>✦</i>
-        <span>WhatsApp Business API</span><i>✦</i>
-        <span>Social Media Marketing</span><i>✦</i>
-        <span>Real Estate Funnels</span><i>✦</i>
-        <span>Healthcare Reels</span><i>✦</i>
-        <span>Web &amp; Landing Pages</span><i>✦</i>
-        <span>Meta Ads</span><i>✦</i>
-        <span>Google Ads</span><i>✦</i>
-        <span>WhatsApp Business API</span><i>✦</i>
-        <span>Social Media Marketing</span><i>✦</i>
-        <span>Real Estate Funnels</span><i>✦</i>
-        <span>Healthcare Reels</span><i>✦</i>
-        <span>Web &amp; Landing Pages</span><i>✦</i>
-      </div>
-      <div class="marquee-track marquee-reverse">
-        <span>Hiranandani Panvel</span><i>◆</i>
-        <span>Satyam Navi Mumbai</span><i>◆</i>
-        <span>K Raheja</span><i>◆</i>
-        <span>Paradise Group</span><i>◆</i>
-        <span>Godrej Properties</span><i>◆</i>
-        <span>Arihant</span><i>◆</i>
-        <span>Dr. Ketaki Clinic</span><i>◆</i>
-        <span>Cerebron Physio</span><i>◆</i>
-        <span>Hiranandani Panvel</span><i>◆</i>
-        <span>Satyam Navi Mumbai</span><i>◆</i>
-        <span>K Raheja</span><i>◆</i>
-        <span>Paradise Group</span><i>◆</i>
-        <span>Godrej Properties</span><i>◆</i>
-        <span>Arihant</span><i>◆</i>
-        <span>Dr. Ketaki Clinic</span><i>◆</i>
-        <span>Cerebron Physio</span><i>◆</i>
-      </div>
-    </div>
-
-    <!-- Services Section -->
-    <section class="section" id="services">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">What We Do</span>
-          <h2>Full-Funnel Growth, <span class="gold-text">All Under One Hat</span></h2>
-          <p>
-            Our mission is to help businesses grow, scale, and stand out in the digital world by combining creative storytelling, data-driven strategies, and modern automation.
-          </p>
-        </div>
-
-        <div class="services-grid">
-          <article class="service-card reveal">
-            <div class="service-icon">📈</div>
-            <h3>Digital Marketing</h3>
-            <p>End-to-end growth strategy with precise audience segmentation, lower acquisition costs, and measurable business outcomes across every digital touchpoint.</p>
-            <ul class="service-list">
-              <li>Full-funnel campaign architecture</li>
-              <li>Real-time ROI &amp; analytics tracking</li>
-              <li>Real estate, healthcare &amp; B2B growth</li>
-            </ul>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-icon">🎯</div>
-            <h3>Meta Ads (FB &amp; Instagram)</h3>
-            <p>Scroll-stopping reels, carousels, and static ad creatives paired with razor-sharp targeting, retargeting, and lookalike audiences that convert attention into enquiries.</p>
-            <ul class="service-list">
-              <li>High-intent Lead Generation campaigns</li>
-              <li>Conversion &amp; Traffic scaling</li>
-              <li>Lower Cost Per Lead (CPL) focus</li>
-            </ul>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-icon">🔍</div>
-            <h3>Google Ads</h3>
-            <p>Capture buyers at the exact moment they search. We structure high-intent Search, Display, and Performance Max campaigns built for qualified leads.</p>
-            <ul class="service-list">
-              <li>High-intent keyword &amp; location targeting</li>
-              <li>Landing page &amp; conversion tracking</li>
-              <li>Transparent ROAS &amp; CPL reporting</li>
-            </ul>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-icon">📱</div>
-            <h3>Social Media Marketing</h3>
-            <p>Build authority, trust, and brand loyalty with consistent visual storytelling, launch reels, UGC content, and data-backed content calendars.</p>
-            <ul class="service-list">
-              <li>Reels, walkthroughs &amp; brand films</li>
-              <li>Content planning &amp; community growth</li>
-              <li>Thought-leadership positioning</li>
-            </ul>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-icon">🌐</div>
-            <h3>Website &amp; Web Development</h3>
-            <p>Fast, mobile-first corporate websites and high-converting project landing pages engineered to turn ad clicks into booked calls and site visits.</p>
-            <ul class="service-list">
-              <li>Custom brand &amp; developer websites</li>
-              <li>High-converting ad landing pages</li>
-              <li>SEO-ready &amp; CRM-integrated forms</li>
-            </ul>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-icon">💬</div>
-            <h3>WhatsApp API Integration</h3>
-            <p>Never lose a lead to slow follow-ups. Automate instant greetings, brochure delivery, buyer qualification, site-visit booking, and CRM sync 24/7.</p>
-            <ul class="service-list">
-              <li>Instant sub-5-second lead response</li>
-              <li>Automated brochure &amp; pricing flows</li>
-              <li>Broadcasts &amp; CRM pipeline sync</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- WhatsApp Business API Automation Showcase (from Brochure PDF 2) -->
-    <section class="section section-alt" id="whatsapp-api">
-      <div class="container">
-        <div class="api-header">
-          <div class="reveal-left">
-            <span class="section-tag">WhatsApp Business API · Automation Edition</span>
-            <h2>Sell More. Follow Up Faster. <span class="gold-text">Close Smarter.</span></h2>
-            <p class="api-lead">
-              78% of buyers choose the company that responds first — and leads go cold within 5 minutes. While emails average an 18% open rate, <strong>WhatsApp delivers a 98% open rate</strong> right where buyers want to talk.
-            </p>
+    <!-- SCREEN 6: Scroll-Driven 1 -> 8 Creatives Showcase -->
+    <section class="scroll-gallery-section scroll-creatives" id="creativesStage">
+      <div class="scroll-gallery-sticky">
+        <div class="container sg-head">
+          <div>
+            <span class="section-tag">CREATIVES</span>
+            <h2>Brand <span class="gold-text">Visuals.</span></h2>
           </div>
-          <div class="api-stats-box reveal-right">
-            <div class="api-stat">
-              <strong>78%</strong>
-              <span>Buyers pick the first responder</span>
-            </div>
-            <div class="api-stat">
-              <strong>98%</strong>
-              <span>WhatsApp message open rate</span>
-            </div>
-            <div class="api-stat">
-              <strong>&lt; 5s</strong>
-              <span>Automated instant reply</span>
-            </div>
-          </div>
+          <div class="sg-counter" id="creativeCounter">01 / 08</div>
         </div>
 
-        <div class="api-showcase">
-          <div class="flow-grid" id="waFlowGrid">
-            <div class="flow-step is-active-step" data-step="0">
-              <span class="step-num">01</span>
-              <h4>New Lead Arrives</h4>
-              <p>Customer enquires via Meta Ads, Google Ads, or website.</p>
-            </div>
-            <div class="flow-step" data-step="1">
-              <span class="step-num">02</span>
-              <h4>Instant Welcome</h4>
-              <p>Branded greeting triggered automatically in seconds.</p>
-            </div>
-            <div class="flow-step" data-step="2">
-              <span class="step-num">03</span>
-              <h4>Brochure &amp; Plans</h4>
-              <p>Project PDFs and floor plans delivered right on chat.</p>
-            </div>
-            <div class="flow-step" data-step="3">
-              <span class="step-num">04</span>
-              <h4>Pricing &amp; Inventory</h4>
-              <p>Shares unit configurations, rates, and payment plans.</p>
-            </div>
-            <div class="flow-step" data-step="4">
-              <span class="step-num">05</span>
-              <h4>Qualifies Buyers</h4>
-              <p>Captures budget, timeline, and purchase intent.</p>
-            </div>
-            <div class="flow-step" data-step="5">
-              <span class="step-num">06</span>
-              <h4>Books Site Visits</h4>
-              <p>Auto-schedules appointments and sends reminders.</p>
-            </div>
-            <div class="flow-step" data-step="6">
-              <span class="step-num">07</span>
-              <h4>Routes Hot Leads</h4>
-              <p>Connects qualified buyers directly to your sales team.</p>
-            </div>
-            <div class="flow-step" data-step="7">
-              <span class="step-num">08</span>
-              <h4>CRM Sync</h4>
-              <p>Every interaction tracked, tagged, and ready for follow-up.</p>
-            </div>
-          </div>
-
-          <!-- Live Animated WhatsApp Chat Latest iPhone Mockup -->
-          <div class="wa-phone reveal-right" aria-label="Live WhatsApp API Automation Preview">
-            <span class="iphone-btn btn-vol-up" aria-hidden="true"></span>
-            <span class="iphone-btn btn-vol-dn" aria-hidden="true"></span>
-            <span class="iphone-btn btn-pwr" aria-hidden="true"></span>
-            <div class="iphone-screen">
-              <div class="iphone-statusbar">
-                <span class="sb-time">9:41</span>
-                <div class="dynamic-island" aria-hidden="true">
-                  <span class="di-speaker"></span>
-                  <span class="di-camera"></span>
-                </div>
-                <span class="sb-icons">5G 🔋</span>
-              </div>
-              <div class="wa-phone-header">
-                <span class="wa-back" aria-hidden="true">‹</span>
-                <img src="assets/logo/logo-icon.png" alt="DigitalDaddy Bot" class="wa-avatar" />
-                <div>
-                  <strong>DigitalDaddy Concierge</strong>
-                  <small>● Automated API · &lt; 5s Reply</small>
-                </div>
-              </div>
-              <div class="wa-chat-body" id="waChatBody"></div>
-              <div class="wa-input-bar" aria-hidden="true">
-                <span class="wa-plus">+</span>
-                <span class="wa-input-pill">Interactive Flow · Tap step 01–08</span>
-                <span class="wa-mic">🎤</span>
-              </div>
-              <div class="iphone-home-bar" aria-hidden="true"></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="built-for reveal">
-          <span class="built-label">Built For:</span>
-          <div class="built-pills">
-            <span>Residential Developers</span>
-            <span>Real Estate Brokers</span>
-            <span>Commercial Property</span>
-            <span>NRI &amp; Investor Funnels</span>
-            <span>Construction Progress Updates</span>
-            <span>Database Re-Engagement</span>
+        <div class="sg-viewport">
+          <div class="sg-track" id="creativesStageTrack">
+            <figure class="p-card is-focused"><img src="assets/creatives/creative-1.png" alt="Creative 01" loading="lazy" /><figcaption><span>01 · Creative</span><strong>Tap to Zoom ↗</strong></figcaption></figure>
+            <figure class="p-card"><img src="assets/creatives/creative-2.png" alt="Creative 02" loading="lazy" /><figcaption><span>02 · Creative</span><strong>Tap to Zoom ↗</strong></figcaption></figure>
+            <figure class="p-card"><img src="assets/creatives/creative-3.png" alt="Creative 03" loading="lazy" /><figcaption><span>03 · Creative</span><strong>Tap to Zoom ↗</strong></figcaption></figure>
+            <figure class="p-card"><img src="assets/creatives/creative-4.png" alt="Creative 04" loading="lazy" /><figcaption><span>04 · Creative</span><strong>Tap to Zoom ↗</strong></figcaption></figure>
+            <figure class="p-card"><img src="assets/creatives/creative-5.png" alt="Creative 05" loading="lazy" /><figcaption><span>05 · Creative</span><strong>Tap to Zoom ↗</strong></figcaption></figure>
+            <figure class="p-card"><img src="assets/creatives/creative-6.png" alt="Creative 06" loading="lazy" /><figcaption><span>06 · Creative</span><strong>Tap to Zoom ↗</strong></figcaption></figure>
+            <figure class="p-card"><img src="assets/creatives/creative-7.png" alt="Creative 07" loading="lazy" /><figcaption><span>07 · Creative</span><strong>Tap to Zoom ↗</strong></figcaption></figure>
+            <figure class="p-card"><img src="assets/creatives/creative-8.png" alt="Creative 08" loading="lazy" /><figcaption><span>08 · Creative</span><strong>Tap to Zoom ↗</strong></figcaption></figure>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Reels & Video Showcase -->
-    <section class="section" id="reels">
-      <div class="container">
-        <div class="section-head-row reveal">
-          <div class="section-head">
-            <span class="section-tag">Reels &amp; Video Production</span>
-            <h2>Scroll-Stopping Reels <span class="gold-text">Built to Convert</span></h2>
-            <p>Real Estate, Healthcare &amp; Brand reels — swipe or tap any reel to play instantly.</p>
-          </div>
-          <div class="carousel-controls" aria-label="Reels Navigation">
-            <button class="carousel-btn" type="button" data-carousel="reelsTrack" data-dir="-1" aria-label="Previous Reels">←</button>
-            <button class="carousel-btn" type="button" data-carousel="reelsTrack" data-dir="1" aria-label="Next Reels">→</button>
-          </div>
-        </div>
+    <!-- Minimal Closing CTA & Glassmorphism Contact Form -->
+    <section class="contact-section" id="contact">
+      <div class="contact-orb orb-gold" aria-hidden="true"></div>
+      <div class="contact-orb orb-slate" aria-hidden="true"></div>
 
-        <div class="filter-bar reel-filter-bar reveal" role="tablist" aria-label="Reels Categories">
-          <button class="reel-filter-btn active" data-reelfilter="all" role="tab" aria-selected="true">All Reels</button>
-          <button class="reel-filter-btn" data-reelfilter="realestate" role="tab" aria-selected="false">Real Estate</button>
-          <button class="reel-filter-btn" data-reelfilter="healthcare" role="tab" aria-selected="false">Healthcare</button>
-        </div>
-
-        <div class="reels-track" id="reelsTrack">
-          <div class="reel-card" data-reelcat="realestate">
-            <span class="reel-pill">Real Estate</span>
-            <video src="assets/reels/reel-1.mp4#t=0.5" preload="metadata" playsinline></video>
-            <button class="reel-play-btn" type="button" aria-label="Play Real Estate Reel 1">▶</button>
-            <div class="reel-meta"><strong>Launch &amp; Property Reel</strong></div>
-          </div>
-          <div class="reel-card" data-reelcat="healthcare">
-            <span class="reel-pill">Dr. Ketaki Clinic</span>
-            <video src="assets/reels/ketaki-1.mp4#t=0.5" preload="metadata" playsinline></video>
-            <button class="reel-play-btn" type="button" aria-label="Play Dr. Ketaki Clinic Reel 1">▶</button>
-            <div class="reel-meta"><strong>Aesthetics &amp; Clinic Reel</strong></div>
-          </div>
-          <div class="reel-card" data-reelcat="healthcare">
-            <span class="reel-pill">Cerebron Physio</span>
-            <video src="assets/reels/cerebron-1.mp4#t=0.5" preload="metadata" playsinline></video>
-            <button class="reel-play-btn" type="button" aria-label="Play Cerebron Physio Rehab Reel 1">▶</button>
-            <div class="reel-meta"><strong>Physio &amp; Rehab Reel</strong></div>
-          </div>
-          <div class="reel-card" data-reelcat="realestate">
-            <span class="reel-pill">Real Estate</span>
-            <video src="assets/reels/reel-2.mp4#t=0.5" preload="metadata" playsinline></video>
-            <button class="reel-play-btn" type="button" aria-label="Play Real Estate Reel 2">▶</button>
-            <div class="reel-meta"><strong>High-Retention Ad Reel</strong></div>
-          </div>
-          <div class="reel-card" data-reelcat="healthcare">
-            <span class="reel-pill">Dr. Ketaki Clinic</span>
-            <video src="assets/reels/ketaki-2.mp4#t=0.5" preload="metadata" playsinline></video>
-            <button class="reel-play-btn" type="button" aria-label="Play Dr. Ketaki Clinic Reel 2">▶</button>
-            <div class="reel-meta"><strong>Clinic Growth Campaign</strong></div>
-          </div>
-          <div class="reel-card" data-reelcat="healthcare">
-            <span class="reel-pill">Cerebron Physio</span>
-            <video src="assets/reels/cerebron-2.mp4#t=0.5" preload="metadata" playsinline></video>
-            <button class="reel-play-btn" type="button" aria-label="Play Cerebron Physio Rehab Reel 2">▶</button>
-            <div class="reel-meta"><strong>Treatment Walkthrough</strong></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Portfolio: Creatives & Ad Proof -->
-    <section class="section section-alt" id="portfolio">
-      <div class="container">
-        <div class="section-head-row reveal">
-          <div class="section-head">
-            <span class="section-tag">Creatives &amp; Performance Proof</span>
-            <h2>Work That <span class="gold-text">Converts Attention Into Leads</span></h2>
-            <p>Swipe through our brand creatives and real Meta &amp; Google Ads results. Tap any card to enlarge.</p>
-          </div>
-          <div class="carousel-controls" aria-label="Portfolio Navigation">
-            <button class="carousel-btn" type="button" data-carousel="portfolioGrid" data-dir="-1" aria-label="Previous Portfolio">←</button>
-            <button class="carousel-btn" type="button" data-carousel="portfolioGrid" data-dir="1" aria-label="Next Portfolio">→</button>
-          </div>
-        </div>
-
-        <div class="filter-bar reveal" role="tablist" aria-label="Portfolio Categories">
-          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Work</button>
-          <button class="filter-btn" data-filter="creatives" role="tab" aria-selected="false">Brand Creatives</button>
-          <button class="filter-btn" data-filter="meta" role="tab" aria-selected="false">Meta Ads Proof</button>
-          <button class="filter-btn" data-filter="google" role="tab" aria-selected="false">Google Ads Proof</button>
-        </div>
-
-        <div class="portfolio-grid" id="portfolioGrid">
-          <!-- Creatives -->
-          <figure class="portfolio-card" data-category="creatives">
-            <img src="assets/creatives/creative-1.png" alt="DigitalDaddy Brand Creative 1" loading="lazy" />
-            <figcaption><span>Brand Creative</span><strong>Campaign Visual 01</strong></figcaption>
-          </figure>
-          <figure class="portfolio-card" data-category="creatives">
-            <img src="assets/creatives/creative-2.png" alt="DigitalDaddy Brand Creative 2" loading="lazy" />
-            <figcaption><span>Brand Creative</span><strong>Campaign Visual 02</strong></figcaption>
-          </figure>
-          <figure class="portfolio-card" data-category="creatives">
-            <img src="assets/creatives/creative-3.png" alt="DigitalDaddy Brand Creative 3" loading="lazy" />
-            <figcaption><span>Brand Creative</span><strong>Campaign Visual 03</strong></figcaption>
-          </figure>
-          <figure class="portfolio-card" data-category="creatives">
-            <img src="assets/creatives/creative-4.png" alt="DigitalDaddy Brand Creative 4" loading="lazy" />
-            <figcaption><span>Brand Creative</span><strong>Campaign Visual 04</strong></figcaption>
-          </figure>
-          <figure class="portfolio-card" data-category="creatives">
-            <img src="assets/creatives/creative-5.png" alt="DigitalDaddy Brand Creative 5" loading="lazy" />
-            <figcaption><span>Brand Creative</span><strong>Campaign Visual 05</strong></figcaption>
-          </figure>
-          <figure class="portfolio-card" data-category="creatives">
-            <img src="assets/creatives/creative-6.png" alt="DigitalDaddy Brand Creative 6" loading="lazy" />
-            <figcaption><span>Brand Creative</span><strong>Campaign Visual 06</strong></figcaption>
-          </figure>
-          <figure class="portfolio-card" data-category="creatives">
-            <img src="assets/creatives/creative-7.png" alt="DigitalDaddy Brand Creative 7" loading="lazy" />
-            <figcaption><span>Brand Creative</span><strong>Campaign Visual 07</strong></figcaption>
-          </figure>
-          <figure class="portfolio-card" data-category="creatives">
-            <img src="assets/creatives/creative-8.png" alt="DigitalDaddy Brand Creative 8" loading="lazy" />
-            <figcaption><span>Brand Creative</span><strong>Campaign Visual 08</strong></figcaption>
-          </figure>
-
-          <!-- Meta Ads Proof -->
-          <figure class="portfolio-card is-wide" data-category="meta">
-            <img src="assets/ads/meta-ads-1.png" alt="Meta Ads Campaign Performance Dashboard 1" loading="lazy" />
-            <figcaption><span>Meta Ads</span><strong>Lead Gen Campaign Results</strong></figcaption>
-          </figure>
-          <figure class="portfolio-card is-wide" data-category="meta">
-            <img src="assets/ads/meta-ads-2.png" alt="Meta Ads Campaign Performance Dashboard 2" loading="lazy" />
-            <figcaption><span>Meta Ads</span><strong>CPL &amp; Conversion Metrics</strong></figcaption>
-          </figure>
-          <figure class="portfolio-card is-wide" data-category="meta">
-            <img src="assets/ads/meta-ads-3.png" alt="Meta Ads Campaign Performance Dashboard 3" loading="lazy" />
-            <figcaption><span>Meta Ads</span><strong>Scaled Ad Account Proof</strong></figcaption>
-          </figure>
-
-          <!-- Google Ads Proof -->
-          <figure class="portfolio-card is-wide" data-category="google">
-            <img src="assets/ads/google-ads-1.png" alt="Google Ads Campaign Performance Dashboard 1" loading="lazy" />
-            <figcaption><span>Google Ads</span><strong>Search &amp; Lead Performance</strong></figcaption>
-          </figure>
-          <figure class="portfolio-card is-wide" data-category="google">
-            <img src="assets/ads/google-ads-2.png" alt="Google Ads Campaign Performance Dashboard 2" loading="lazy" />
-            <figcaption><span>Google Ads</span><strong>High-Intent Buyer Conversions</strong></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- Websites & Landing Pages Portfolio -->
-    <section class="section" id="websites">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">Web &amp; Landing Pages</span>
-          <h2>Websites &amp; Launch Pages <span class="gold-text">Built to Convert</span></h2>
-          <p>From corporate brand portals to high-converting real estate launch pages for leading developers across Navi Mumbai and beyond.</p>
-        </div>
-
-        <div class="web-tabs reveal">
-          <button class="web-tab active" data-webtab="corporate">Corporate &amp; Brand Websites (12)</button>
-          <button class="web-tab" data-webtab="landing">Real Estate Landing Pages (27)</button>
-        </div>
-
-        <div class="web-panel active" id="panel-corporate">
-          <div class="web-grid" data-webgrid>
-            <a href="https://dd360media.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Digital Daddy 360 Media</strong><span>dd360media.com ↗</span></a>
-            <a href="https://chanddevelopers.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Chand Developers</strong><span>chanddevelopers.com ↗</span></a>
-            <a href="https://newskyinfra.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Newsky Infra</strong><span>newskyinfra.com ↗</span></a>
-            <a href="https://www.thedomus.in/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>The Domus</strong><span>thedomus.in ↗</span></a>
-            <a href="https://directlybydevelopers.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Directly By Developers</strong><span>directlybydevelopers.com ↗</span></a>
-            <a href="https://satyamnavimumbai.com/queensnecklace/index.html" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Satyam Queens Necklace</strong><span>satyamnavimumbai.com ↗</span></a>
-            <a href="https://marinexvpl.in/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Marinex VPL</strong><span>marinexvpl.in ↗</span></a>
-            <a href="https://www.taimurinternationalschool.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Taimur International School</strong><span>taimurinternationalschool.com ↗</span></a>
-            <a href="https://www.sainteriorsolution.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>SA Interior Solution</strong><span>sainteriorsolution.com ↗</span></a>
-            <a href="https://shivangilights.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Shivangi Lights</strong><span>shivangilights.com ↗</span></a>
-            <a href="https://mhatrenurserylandscape.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Mhatre Nursery &amp; Landscape</strong><span>mhatrenurserylandscape.com ↗</span></a>
-            <a href="https://shreeshaktisolutions.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Shree Shakti Solutions</strong><span>shreeshaktisolutions.com ↗</span></a>
-          </div>
-          <div class="web-more-wrap">
-            <button type="button" class="btn btn-outline btn-sm web-toggle-btn">Show All 12 Websites ↓</button>
-          </div>
-        </div>
-
-        <div class="web-panel" id="panel-landing">
-          <div class="web-grid" data-webgrid>
-            <a href="https://hiranandanipanvel.in/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Hiranandani Panvel</strong><span>hiranandanipanvel.in ↗</span></a>
-            <a href="https://satyamnavimumbai.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Satyam Navi Mumbai</strong><span>satyamnavimumbai.com ↗</span></a>
-            <a href="https://kharghar-saiworldempire.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Sai World Empire Kharghar</strong><span>kharghar-saiworldempire.com ↗</span></a>
-            <a href="https://paradise-saiworldone.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Paradise Sai World One</strong><span>paradise-saiworldone.com ↗</span></a>
-            <a href="https://paradisesaiworldcity-panvel.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Paradise Sai World City</strong><span>paradisesaiworldcity-panvel.com ↗</span></a>
-            <a href="https://paradise-saisuncity.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Paradise Sai Sun City</strong><span>paradise-saisuncity.com ↗</span></a>
-            <a href="https://krahejajadecity-navimumbai.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>K Raheja Jade City</strong><span>krahejajadecity-navimumbai.com ↗</span></a>
-            <a href="https://rahejalunaris-navimumbai.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Raheja Lunaris</strong><span>rahejalunaris-navimumbai.com ↗</span></a>
-            <a href="https://raheja-worldtradecenter.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Raheja World Trade Center</strong><span>raheja-worldtradecenter.com ↗</span></a>
-            <a href="https://raheja-atlantisjuinagar.com/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Raheja Atlantis Juinagar</strong><span>raheja-atlantisjuinagar.com ↗</span></a>
-            <a href="https://directlybydevelopers.com/godrejkharghar/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Godrej Kharghar</strong><span>directlybydevelopers.com ↗</span></a>
-            <a href="https://directlybydevelopers.com/godrejbayview/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Godrej Bayview</strong><span>directlybydevelopers.com ↗</span></a>
-            <a href="https://directlybydevelopers.com/arihant-advika/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Arihant Advika</strong><span>directlybydevelopers.com ↗</span></a>
-            <a href="https://directlybydevelopers.com/arihant-alishan-kharghar/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Arihant Alishan</strong><span>directlybydevelopers.com ↗</span></a>
-            <a href="https://directlybydevelopers.com/satyammetroshowstopper/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Satyam Metro Showstopper</strong><span>directlybydevelopers.com ↗</span></a>
-            <a href="https://directlybydevelopers.com/bhagwati-gami-kharghar/" target="_blank" rel="noopener noreferrer" class="web-card"><div class="web-dots"><i></i><i></i><i></i></div><strong>Bhagwati Gami Kharghar</strong><span>directlybydevelopers.com ↗</span></a>
-          </div>
-          <div class="web-more-wrap">
-            <button type="button" class="btn btn-outline btn-sm web-toggle-btn">Show All 16 Landing Pages ↓</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact & Free Consultation -->
-    <section class="section section-alt" id="contact">
       <div class="container contact-grid">
-        <div class="contact-info reveal-left">
-          <span class="section-tag">Let’s Build Your Brand</span>
-          <h2>Ready for <span class="gold-text">Better Ideas &amp; Bigger Brands?</span></h2>
-          <p>Connect with Team DigitalDaddy for a free strategy consultation on your ads, creatives, website, or WhatsApp API automation.</p>
+        <div class="contact-info">
+          <span class="section-tag">HIRE US</span>
+          <h2>Want a brand that <span class="gold-text">dominates?</span></h2>
+          <p class="contact-sub">S12-89, Haware Centurion Complex, Sector 19A, Seawoods East, Nerul, Navi Mumbai 400706</p>
 
-          <div class="contact-cards">
-            <div class="c-item">
-              <span class="c-icon">📍</span>
-              <div>
-                <strong>Office Address</strong>
-                <p>S12-89, Haware Centurion Complex, Sector 19A, Seawoods East, Nerul, Navi Mumbai 400706</p>
-              </div>
-            </div>
-            <div class="c-item">
-              <span class="c-icon">📞</span>
-              <div>
-                <strong>Call / WhatsApp</strong>
-                <p>
-                  <a href="tel:+919004340192">+91 90043 40192</a> ·
-                  <a href="tel:+919653291772">+91 96532 91772</a> ·
-                  <a href="tel:+918591049531">+91 85910 49531</a>
-                </p>
-              </div>
-            </div>
-            <div class="c-item">
-              <span class="c-icon">✉️</span>
-              <div>
-                <strong>Email</strong>
-                <p><a href="mailto:marketing@digitaldaddy.co.in">marketing@digitaldaddy.co.in</a></p>
-              </div>
-            </div>
+          <div class="contact-meta-list">
+            <a href="tel:+919004340192" class="glass-pill">📞 +91 90043 40192</a>
+            <a href="tel:+919653291772" class="glass-pill">📞 +91 96532 91772</a>
+            <a href="mailto:marketing@digitaldaddy.co.in" class="glass-pill">✉️ marketing@digitaldaddy.co.in</a>
           </div>
 
-          <div class="social-row">
-            <a href="https://www.instagram.com/digitaldaddy.co.in?igsh=MTFxOG5iMDRxbWRtZw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="social-pill">📸 Instagram</a>
-            <a href="https://www.linkedin.com/company/digitaldaddycoin/?viewAsMember=true" target="_blank" rel="noopener noreferrer" class="social-pill">💼 LinkedIn</a>
+          <div class="contact-socials">
+            <a href="https://www.instagram.com/digitaldaddy.co.in?igsh=MTFxOG5iMDRxbWRtZw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+            <a href="https://www.linkedin.com/company/digitaldaddycoin/?viewAsMember=true" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://dd360media.com/" target="_blank" rel="noopener noreferrer">DD360Media.com ↗</a>
           </div>
         </div>
 
-        <form class="contact-form reveal-right" id="leadForm">
-          <h3>Book a Free Consultation</h3>
+        <form class="glass-form" id="leadForm">
+          <h3>Start a Project</h3>
           <div class="form-group">
             <label for="leadName">Your Name</label>
             <input type="text" id="leadName" name="name" placeholder="e.g. Rahul Sharma" required />
@@ -680,46 +305,41 @@
             </div>
           </div>
           <div class="form-group">
-            <label>Service Needed (Tap to Select)</label>
+            <label>Service Needed</label>
             <div class="service-chips" id="serviceChips" role="radiogroup" aria-label="Service Needed">
-              <button type="button" class="s-chip active" data-val="Digital Marketing (Full 360°)">360° Marketing</button>
+              <button type="button" class="s-chip is-active" data-val="360° Digital Marketing">360° Growth</button>
               <button type="button" class="s-chip" data-val="Meta Ads">Meta Ads</button>
               <button type="button" class="s-chip" data-val="Google Ads">Google Ads</button>
               <button type="button" class="s-chip" data-val="WhatsApp API">WhatsApp API</button>
-              <button type="button" class="s-chip" data-val="Social Media Marketing">Social Media</button>
-              <button type="button" class="s-chip" data-val="Website & Web Development">Website</button>
+              <button type="button" class="s-chip" data-val="Viral Reels">Reels</button>
+              <button type="button" class="s-chip" data-val="Website & UI/UX">Website</button>
             </div>
-            <input type="hidden" id="leadService" name="service" value="Digital Marketing (Full 360°)" />
+            <input type="hidden" id="leadService" name="service" value="360° Digital Marketing" />
           </div>
           <div class="form-group">
-            <label for="leadMsg">Project Details</label>
-            <textarea id="leadMsg" name="message" rows="3" placeholder="Tell us about your brand, project, or goals..."></textarea>
+            <label for="leadMsg">Project Brief</label>
+            <textarea id="leadMsg" name="message" rows="3" placeholder="Tell us about your brand or campaign goals..."></textarea>
           </div>
-          <button type="submit" class="btn btn-gold btn-full">Send Enquiry on WhatsApp →</button>
+          <button type="submit" class="btn btn-gold btn-full">Send on WhatsApp ↗</button>
           <p class="form-note" id="formNote" aria-live="polite"></p>
         </form>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="assets/logo/logo-full.jpg" alt="DigitalDaddy 360 Media" class="footer-logo" />
-        <span>Better Ideas. Bigger Brands.</span>
-      </div>
-      <p class="footer-copy">© 2026 Digital Daddy 360 Media. All rights reserved. · <a href="https://dd360media.com/" target="_blank" rel="noopener noreferrer">DD360MEDIA.COM</a></p>
+      <span>© 2026 DigitalDaddy360 Media</span>
+      <span>Better Ideas. Bigger Brands.</span>
     </div>
   </footer>
 
   <!-- Lightbox Modal -->
   <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image Preview">
-    <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">✕</button>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">✕</button>
     <img src="" alt="" id="lightboxImg" />
-    <p id="lightboxCaption"></p>
   </div>
 
-  <script src="script.js?v=23"></script>
+  <script src="script.js?v=38"></script>
 </body>
 </html>
