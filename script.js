@@ -112,6 +112,24 @@ document.addEventListener('DOMContentLoaded', () => {
     wordTokens = Array.from(statementEl.querySelectorAll('.w-tok'));
   }
 
+  // Controlled Sticky Runway Service Focus (Desktop + Mobile, 180ms step hold)
+  const servicesSection = document.getElementById('services');
+  const srvStickyWrap = document.querySelector('.srv-sticky-wrap');
+  const srvWords = Array.from(document.querySelectorAll('.srv-word'));
+  let srvCurrentIdx = 0;
+  let srvTargetIdx = 0;
+  let srvStepTimer = null;
+
+  const stepServiceFocus = () => {
+    if (srvCurrentIdx === srvTargetIdx) {
+      srvStepTimer = null;
+      return;
+    }
+    srvCurrentIdx += srvTargetIdx > srvCurrentIdx ? 1 : -1;
+    srvWords.forEach((w, i) => w.classList.toggle('is-lit', i === srvCurrentIdx));
+    srvStepTimer = setTimeout(stepServiceFocus, 180);
+  };
+
   const onScroll = () => {
     navbar.classList.toggle('scrolled', window.scrollY > 24);
     if (scrollProgress) {
@@ -158,21 +176,15 @@ document.addEventListener('DOMContentLoaded', () => {
       wordTokens.forEach((tok, i) => tok.classList.toggle('is-lit', i <= litCount));
     }
 
-    // Update WithHoney Editorial Services Scroll-Focus
-    const srvWords = document.querySelectorAll('.srv-word');
-    if (srvWords.length) {
-      const vpCenter = window.innerHeight * 0.52;
-      let closest = srvWords[0];
-      let bestDist = Infinity;
-      srvWords.forEach((w) => {
-        const r = w.getBoundingClientRect();
-        const d = Math.abs(r.top + r.height * 0.5 - vpCenter);
-        if (d < bestDist) {
-          bestDist = d;
-          closest = w;
-        }
-      });
-      srvWords.forEach((w) => w.classList.toggle('is-lit', w === closest));
+    // Update Controlled Sticky Services Scroll-Focus (0 -> 1 across 240vh runway)
+    if (servicesSection && srvStickyWrap && srvWords.length) {
+      const rect = servicesSection.getBoundingClientRect();
+      const scrollable = servicesSection.offsetHeight - srvStickyWrap.offsetHeight;
+      const progress = scrollable > 0 ? Math.max(0, Math.min(1, -rect.top / scrollable)) : 0;
+      srvTargetIdx = Math.min(srvWords.length - 1, Math.round(progress * (srvWords.length - 1)));
+      if (!srvStepTimer && srvCurrentIdx !== srvTargetIdx) {
+        stepServiceFocus();
+      }
     }
 
     // Update Scroll-Driven 1->10 Reels & 1->8 Creatives Stage
