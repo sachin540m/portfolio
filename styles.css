@@ -625,6 +625,11 @@ a {
   padding-left: 50vw;
 }
 
+#creativesStageTrack {
+  flex-direction: row-reverse;
+  width: max-content;
+}
+
 .reel-card {
   position: relative;
   flex: 0 0 250px;

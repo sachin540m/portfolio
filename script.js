@@ -200,7 +200,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const gap = 24;
     const cardStep = firstCard.offsetWidth + gap;
     const totalSpan = cardStep * (cards.length - 1);
-    const offset = progress * totalSpan;
+    // Reels glide Right -> Left; Creatives glide Left -> Right
+    const offset = isReels ? progress * totalSpan : (1 - progress) * totalSpan;
 
     // Center the active card under 50vw padding-left
     track.style.transform = `translate3d(${-(offset + firstCard.offsetWidth * 0.5)}px, 0, 0)`;
