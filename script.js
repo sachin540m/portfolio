@@ -95,7 +95,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   for (let i = 0; i < frameCount; i++) {
     const img = new Image();
-    img.src = `assets/frames/frame-${String(i + 1).padStart(3, '0')}.webp?v=45`;
+    img.src = `assets/frames/frame-${String(i + 1).padStart(3, '0')}.webp?v=46`;
     if (i === 0) img.onload = () => drawCoverFrame(img);
     frames[i] = img;
   }
