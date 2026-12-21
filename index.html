@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=51" />
+  <link rel="stylesheet" href="styles.css?v=52" />
 </head>
 <body>
   <!-- Minimal Top Navigation -->
@@ -184,7 +184,7 @@
           </div>
           <div class="work-tabs" role="tablist" aria-label="Work Categories">
             <button class="w-tab is-active" data-wtab="reels" role="tab" aria-selected="true">Reels (10)</button>
-            <button class="w-tab" data-wtab="creatives" role="tab" aria-selected="false">Creatives (8)</button>
+            <button class="w-tab" data-wtab="creatives" role="tab" aria-selected="false">Creatives (38)</button>
             <button class="w-tab" data-wtab="ads" role="tab" aria-selected="false">Ad Proof (4)</button>
             <button class="w-tab" data-wtab="websites" role="tab" aria-selected="false">Websites (12)</button>
           </div>
@@ -258,15 +258,61 @@
 
         <!-- Creatives Panel -->
         <div class="w-panel" id="wpanel-creatives">
+          <div class="creative-filters" role="group" aria-label="Filter Creatives by Project">
+            <button class="c-filter is-active" data-cfilter="all" type="button">All (38)</button>
+            <button class="c-filter" data-cfilter="solace" type="button">Solace Bangalore (10)</button>
+            <button class="c-filter" data-cfilter="gharlo" type="button">Gharlo 4BHK (6)</button>
+            <button class="c-filter" data-cfilter="city-zone" type="button">City Zone (4)</button>
+            <button class="c-filter" data-cfilter="matrix" type="button">Matrix Estella (4)</button>
+            <button class="c-filter" data-cfilter="cm" type="button">CM Creative (3)</button>
+            <button class="c-filter" data-cfilter="jaibalaji" type="button">Jai Balaji Labdhi (3)</button>
+            <button class="c-filter" data-cfilter="studio" type="button">Studio Mix (8)</button>
+          </div>
           <div class="creatives-grid">
-            <figure class="p-card"><img src="assets/creatives/creative-1.png" alt="Creative 01" loading="lazy" /><figcaption><span>Creative 01</span><strong>View ↗</strong></figcaption></figure>
-            <figure class="p-card"><img src="assets/creatives/creative-2.png" alt="Creative 02" loading="lazy" /><figcaption><span>Creative 02</span><strong>View ↗</strong></figcaption></figure>
-            <figure class="p-card"><img src="assets/creatives/creative-3.png" alt="Creative 03" loading="lazy" /><figcaption><span>Creative 03</span><strong>View ↗</strong></figcaption></figure>
-            <figure class="p-card"><img src="assets/creatives/creative-4.png" alt="Creative 04" loading="lazy" /><figcaption><span>Creative 04</span><strong>View ↗</strong></figcaption></figure>
-            <figure class="p-card"><img src="assets/creatives/creative-5.png" alt="Creative 05" loading="lazy" /><figcaption><span>Creative 05</span><strong>View ↗</strong></figcaption></figure>
-            <figure class="p-card"><img src="assets/creatives/creative-6.png" alt="Creative 06" loading="lazy" /><figcaption><span>Creative 06</span><strong>View ↗</strong></figcaption></figure>
-            <figure class="p-card"><img src="assets/creatives/creative-7.png" alt="Creative 07" loading="lazy" /><figcaption><span>Creative 07</span><strong>View ↗</strong></figcaption></figure>
-            <figure class="p-card"><img src="assets/creatives/creative-8.png" alt="Creative 08" loading="lazy" /><figcaption><span>Creative 08</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="solace"><img src="assets/creatives/solace-bangalore-1.webp" alt="Solace Bangalore 01" loading="lazy" /><figcaption><span>Solace Bangalore · 01</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="solace"><img src="assets/creatives/solace-bangalore-2.webp" alt="Solace Bangalore 02" loading="lazy" /><figcaption><span>Solace Bangalore · 02</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="solace"><img src="assets/creatives/solace-bangalore-3.webp" alt="Solace Bangalore 03" loading="lazy" /><figcaption><span>Solace Bangalore · 03</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="solace"><img src="assets/creatives/solace-bangalore-4.webp" alt="Solace Bangalore 04" loading="lazy" /><figcaption><span>Solace Bangalore · 04</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="solace"><img src="assets/creatives/solace-bangalore-5.webp" alt="Solace Bangalore 05" loading="lazy" /><figcaption><span>Solace Bangalore · 05</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="solace"><img src="assets/creatives/solace-bangalore-6.webp" alt="Solace Bangalore 06" loading="lazy" /><figcaption><span>Solace Bangalore · 06</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="solace"><img src="assets/creatives/solace-bangalore-7.webp" alt="Solace Bangalore 07" loading="lazy" /><figcaption><span>Solace Bangalore · 07</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="solace"><img src="assets/creatives/solace-bangalore-8.webp" alt="Solace Bangalore 08" loading="lazy" /><figcaption><span>Solace Bangalore · 08</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="solace"><img src="assets/creatives/solace-bangalore-9.webp" alt="Solace Bangalore 09" loading="lazy" /><figcaption><span>Solace Bangalore · 09</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="solace"><img src="assets/creatives/solace-bangalore-10.webp" alt="Solace Bangalore 10" loading="lazy" /><figcaption><span>Solace Bangalore · 10</span><strong>View ↗</strong></figcaption></figure>
+
+            <figure class="p-card" data-cat="gharlo"><img src="assets/creatives/gharlo-4bhk-1.webp" alt="Gharlo 4BHK 01" loading="lazy" /><figcaption><span>Gharlo 4BHK · 01</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="gharlo"><img src="assets/creatives/gharlo-4bhk-2.webp" alt="Gharlo 4BHK 02" loading="lazy" /><figcaption><span>Gharlo 4BHK · 02</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="gharlo"><img src="assets/creatives/gharlo-4bhk-3.webp" alt="Gharlo 4BHK 03" loading="lazy" /><figcaption><span>Gharlo 4BHK · 03</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="gharlo"><img src="assets/creatives/gharlo-4bhk-4.webp" alt="Gharlo 4BHK 04" loading="lazy" /><figcaption><span>Gharlo 4BHK · 04</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="gharlo"><img src="assets/creatives/gharlo-4bhk-5.webp" alt="Gharlo 4BHK 05" loading="lazy" /><figcaption><span>Gharlo 4BHK · 05</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="gharlo"><img src="assets/creatives/gharlo-4bhk-6.webp" alt="Gharlo 4BHK 06" loading="lazy" /><figcaption><span>Gharlo 4BHK · 06</span><strong>View ↗</strong></figcaption></figure>
+
+            <figure class="p-card" data-cat="city-zone"><img src="assets/creatives/city-zone-1.webp" alt="City Zone 01" loading="lazy" /><figcaption><span>City Zone · 01</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="city-zone"><img src="assets/creatives/city-zone-2.webp" alt="City Zone 02" loading="lazy" /><figcaption><span>City Zone · 02</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="city-zone"><img src="assets/creatives/city-zone-3.webp" alt="City Zone 03" loading="lazy" /><figcaption><span>City Zone · 03</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="city-zone"><img src="assets/creatives/city-zone-4.webp" alt="City Zone 04" loading="lazy" /><figcaption><span>City Zone · 04</span><strong>View ↗</strong></figcaption></figure>
+
+            <figure class="p-card" data-cat="matrix"><img src="assets/creatives/matrix-estella-1.webp" alt="Matrix Estella 01" loading="lazy" /><figcaption><span>Matrix Estella · 01</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="matrix"><img src="assets/creatives/matrix-estella-2.webp" alt="Matrix Estella 02" loading="lazy" /><figcaption><span>Matrix Estella · 02</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="matrix"><img src="assets/creatives/matrix-estella-3.webp" alt="Matrix Estella 03" loading="lazy" /><figcaption><span>Matrix Estella · 03</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="matrix"><img src="assets/creatives/matrix-estella-4.webp" alt="Matrix Estella 04" loading="lazy" /><figcaption><span>Matrix Estella · 04</span><strong>View ↗</strong></figcaption></figure>
+
+            <figure class="p-card" data-cat="cm"><img src="assets/creatives/cm-creative-1.webp" alt="CM Creative 01" loading="lazy" /><figcaption><span>CM Creative · 01</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="cm"><img src="assets/creatives/cm-creative-2.webp" alt="CM Creative 02" loading="lazy" /><figcaption><span>CM Creative · 02</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="cm"><img src="assets/creatives/cm-creative-3.webp" alt="CM Creative 03" loading="lazy" /><figcaption><span>CM Creative · 03</span><strong>View ↗</strong></figcaption></figure>
+
+            <figure class="p-card" data-cat="jaibalaji"><img src="assets/creatives/jaibalaji-labdhi-1.webp" alt="Jai Balaji Labdhi 01" loading="lazy" /><figcaption><span>Jai Balaji Labdhi · 01</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="jaibalaji"><img src="assets/creatives/jaibalaji-labdhi-2.webp" alt="Jai Balaji Labdhi 02" loading="lazy" /><figcaption><span>Jai Balaji Labdhi · 02</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="jaibalaji"><img src="assets/creatives/jaibalaji-labdhi-3.webp" alt="Jai Balaji Labdhi 03" loading="lazy" /><figcaption><span>Jai Balaji Labdhi · 03</span><strong>View ↗</strong></figcaption></figure>
+
+            <figure class="p-card" data-cat="studio"><img src="assets/creatives/creative-1.png" alt="Creative 01" loading="lazy" /><figcaption><span>Studio Mix · 01</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="studio"><img src="assets/creatives/creative-2.png" alt="Creative 02" loading="lazy" /><figcaption><span>Studio Mix · 02</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="studio"><img src="assets/creatives/creative-3.png" alt="Creative 03" loading="lazy" /><figcaption><span>Studio Mix · 03</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="studio"><img src="assets/creatives/creative-4.png" alt="Creative 04" loading="lazy" /><figcaption><span>Studio Mix · 04</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="studio"><img src="assets/creatives/creative-5.png" alt="Creative 05" loading="lazy" /><figcaption><span>Studio Mix · 05</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="studio"><img src="assets/creatives/creative-6.png" alt="Creative 06" loading="lazy" /><figcaption><span>Studio Mix · 06</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="studio"><img src="assets/creatives/creative-7.png" alt="Creative 07" loading="lazy" /><figcaption><span>Studio Mix · 07</span><strong>View ↗</strong></figcaption></figure>
+            <figure class="p-card" data-cat="studio"><img src="assets/creatives/creative-8.png" alt="Creative 08" loading="lazy" /><figcaption><span>Studio Mix · 08</span><strong>View ↗</strong></figcaption></figure>
           </div>
         </div>
 

@@ -124,6 +124,20 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // Creatives Project Filter Pills
+  const cFilters = document.querySelectorAll('.c-filter');
+  const creativeCards = document.querySelectorAll('#wpanel-creatives .p-card');
+  cFilters.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const cat = btn.dataset.cfilter;
+      cFilters.forEach((b) => b.classList.toggle('is-active', b === btn));
+      creativeCards.forEach((card) => {
+        const show = cat === 'all' || card.dataset.cat === cat;
+        card.classList.toggle('is-hidden', !show);
+      });
+    });
+  });
+
   // Manual Reel Click-to-Play (single active reel)
   const allVideos = document.querySelectorAll('.reel-card video');
   document.querySelectorAll('.reel-card').forEach((card) => {
