@@ -9,7 +9,8 @@
   --muted: #9aa3b8;
   --border: rgba(245, 166, 35, 0.28);
   --border-subtle: rgba(255, 255, 255, 0.1);
-  --font-display: 'Anton', Impact, sans-serif;
+  --font-display: 'Syne', sans-serif;
+  --font-counter: 'Space Grotesk', sans-serif;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-serif: 'Playfair Display', Georgia, serif;
 }
@@ -297,9 +298,10 @@ a {
 
 .hero-display {
   font-family: var(--font-display);
-  font-size: clamp(3.1rem, 7vw, 6.2rem);
-  line-height: 0.94;
-  letter-spacing: 0.01em;
+  font-weight: 800;
+  font-size: clamp(1.85rem, 3.55vw, 3.2rem);
+  line-height: 1.14;
+  letter-spacing: 0.015em;
   text-transform: uppercase;
   margin-bottom: 20px;
 }
@@ -397,9 +399,12 @@ a {
 }
 
 .index-stats strong {
-  font-family: var(--font-display);
-  font-size: 1.75rem;
-  line-height: 1;
+  font-family: var(--font-counter);
+  font-weight: 700;
+  font-size: 1.65rem;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.05;
 }
 
 /* Bottom High-Contrast Ticker */
@@ -527,6 +532,22 @@ a {
   font-size: 0.92rem;
 }
 
+.srv-card-wide {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 28px;
+}
+
+.srv-card-wide .srv-num {
+  margin-bottom: 0;
+}
+
+.srv-card-wide h3 {
+  margin-bottom: 0;
+}
+
 /* WORK SECTION (100% Manual Browse) */
 .work-section {
   padding: 88px 0;
@@ -649,6 +670,53 @@ a {
   padding: 22px 16px 14px;
   background: linear-gradient(180deg, transparent, rgba(7, 9, 15, 0.92));
   font-size: 0.88rem;
+}
+
+.work-subblock + .work-subblock {
+  margin-top: 44px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.work-subhead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.subhead-num {
+  font-family: var(--font-counter);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--gold);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(245, 166, 35, 0.14);
+  border: 1px solid rgba(245, 166, 35, 0.3);
+}
+
+.work-subhead h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.subhead-count {
+  margin-left: auto;
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.reels-empty-box {
+  padding: 28px 22px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  color: var(--muted);
+  font-size: 0.92rem;
+  text-align: center;
 }
 
 .creative-filters {
